@@ -1,6 +1,10 @@
-<img src="https://raw.githubusercontent.com/Debajyoti02-mac/Debajyoti02-mac/main/assets/banner.svg" width="100%" alt="Debajyoti Hazra banner" />
-
 ```bash
+ ____       _                 _       _   _
+|  _ \  ___| |__   __ _      | | ___ | |_(_)
+| | | |/ _ \ '_ \ / _` |  _  | |/ _ \| __| |
+| |_| |  __/ |_) | (_| | | |_| | (_) | |_| |
+|____/ \___|_.__/ \__,_|  \___/ \___/ \__|_|
+
 debajyoti@dev:~$ whoami
 Debajyoti Hazra | AI Systems & Backend Engineer | West Bengal, India
 
@@ -55,16 +59,10 @@ inference   Groq · Ollama (local, Apple Silicon)
 
 ---
 
-### `~/stats`
-
-![Followers](https://img.shields.io/github/followers/Debajyoti02-mac?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000000&color=0d1117)
-
----
-
 ### `~/connect`
 
-[![GitHub](https://img.shields.io/badge/GitHub-Debajyoti02--mac-000000?style=for-the-badge&logo=github&logoColor=00ff41)](https://github.com/Debajyoti02-mac)
-
 ```bash
+github   https://github.com/Debajyoti02-mac
+
 debajyoti@dev:~$ exit
 ```
