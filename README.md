@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:0d1117&height=180&section=header&text=Debajyoti%20Hazra&fontColor=00ff41&fontSize=42&fontAlignY=38&desc=AI%20Systems%20%26%20Backend%20Engineer&descColor=8b949e&descSize=16&descAlignY=58" width="100%" alt="banner" />
+<img src="assets/banner.svg" width="100%" alt="Debajyoti Hazra banner" />
 
 ```bash
 debajyoti@dev:~$ whoami
@@ -57,14 +57,7 @@ inference   Groq · Ollama (local, Apple Silicon)
 
 ### `~/stats`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Debajyoti02-mac&show_icons=true&hide_border=true&bg_color=000000&title_color=00ff41&icon_color=00ff41&text_color=c9d1d9" height="150" alt="stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debajyoti02-mac&layout=compact&hide_border=true&bg_color=000000&title_color=00ff41&text_color=c9d1d9" height="150" alt="languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Debajyoti02-mac&bg_color=000000&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph" />
-</p>
+![Followers](https://img.shields.io/github/followers/Debajyoti02-mac?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=000000&color=0d1117)
 
 ---
 
@@ -75,5 +68,3 @@ inference   Groq · Ollama (local, Apple Silicon)
 ```bash
 debajyoti@dev:~$ exit
 ```
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:000000&height=100&section=footer" width="100%" alt="footer" />
